@@ -1,2 +1,10 @@
-# ai-chatbot-guides
-AI chatbot guides — build and use chatbots effectively
+# AI Chatbot Guides
+
+Build and use AI chatbots effectively.
+
+## Guides
+- Chatbot platforms
+- Use cases
+- Best practices
+
+Chatbot guides at [AI TrendWave](https://aitrendwave.com).
